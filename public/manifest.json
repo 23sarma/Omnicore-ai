@@ -1,0 +1,23 @@
+{
+  "short_name": "OmniCore",
+  "name": "OmniCore AI",
+  "description": "An autonomous, multilingual AI command center featuring a suite of advanced tools for creative generation, problem-solving, and knowledge exploration.",
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#0a0a0a",
+  "background_color": "#0a0a0a"
+}

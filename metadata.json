@@ -1,0 +1,7 @@
+{
+  "name": "Copy of OmniCore AI",
+  "description": "An autonomous, multilingual AI command center featuring a suite of advanced tools for creative generation, problem-solving, and knowledge exploration. Powered by the OmniCore Sovereign Core.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
